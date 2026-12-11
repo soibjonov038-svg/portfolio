@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041230"/>
+      <stop offset="50%" stop-color="#0B2A6B"/>
+      <stop offset="100%" stop-color="#030A1B"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="canMetal" x1="510" y1="120" x2="770" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="35%" stop-color="#60A5FA"/>
+      <stop offset="65%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="360" r="400" fill="url(#blueGlow)"/>
+  <!-- Dynamic beverage energy waves -->
+  <path d="M0 440 C260 320, 420 560, 660 380 C900 200, 1080 420, 1280 300" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="18" stroke-linecap="round"/>
+  <path d="M0 490 C280 370, 460 610, 700 430 C940 250, 1100 460, 1280 350" stroke="#EF4444" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round"/>
+  <!-- Stylized Sleek Beverage Can -->
+  <g transform="translate(640, 360) rotate(-10)">
+    <rect x="-105" y="-215" width="210" height="430" rx="34" fill="url(#canMetal)" stroke="#93C5FD" stroke-opacity="0.7" stroke-width="2.5"/>
+    <!-- Top & bottom metallic rims -->
+    <rect x="-92" y="-228" width="184" height="22" rx="11" fill="#CBD5E1"/>
+    <rect x="-90" y="206" width="180" height="18" rx="9" fill="#94A3B8"/>
+    <!-- Classic tricolore circle emblem -->
+    <circle cx="0" cy="-10" r="68" fill="#FFFFFF" fill-opacity="0.96"/>
+    <path d="M-64 -26 A68 68 0 0 1 64 -26 Q0 4 -64 -26 Z" fill="#EF4444"/>
+    <path d="M-64 10 A68 68 0 0 0 64 10 Q0 42 -64 10 Z" fill="#1D4ED8"/>
+    <!-- Highlight specular streak -->
+    <rect x="-72" y="-190" width="22" height="380" rx="11" fill="#FFFFFF" fill-opacity="0.18"/>
+  </g>
+  <!-- Sparkling droplets -->
+  <circle cx="420" cy="220" r="14" fill="#93C5FD" fill-opacity="0.75"/>
+  <circle cx="850" cy="240" r="18" fill="#60A5FA" fill-opacity="0.65"/>
+  <circle cx="885" cy="480" r="11" fill="#F87171" fill-opacity="0.75"/>
+  <circle cx="385" cy="495" r="16" fill="#BFDBFE" fill-opacity="0.65"/>
+  <circle cx="790" cy="155" r="8" fill="#FFFFFF" fill-opacity="0.8"/>
+</svg>

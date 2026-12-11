@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E160F"/>
+      <stop offset="55%" stop-color="#2D2016"/>
+      <stop offset="100%" stop-color="#110C08"/>
+    </linearGradient>
+    <radialGradient id="bronzeGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#E2B857" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#E2B857" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="350" r="410" fill="url(#bronzeGlow)"/>
+  <!-- Classic Corporate Pillars & Growth Cards -->
+  <rect x="220" y="130" width="840" height="460" rx="28" fill="#18120C" stroke="#E2B857" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- 3 Service Cards -->
+  <g>
+    <rect x="265" y="330" width="230" height="215" rx="18" fill="#251C14" stroke="#E2B857" stroke-opacity="0.3"/>
+    <circle cx="315" cy="380" r="24" fill="#E2B857" fill-opacity="0.2" stroke="#E2B857"/>
+    <rect x="292" y="428" width="150" height="14" rx="7" fill="#FAF5EB" fill-opacity="0.85"/>
+    <rect x="292" y="458" width="175" height="10" rx="5" fill="#C4B5A0" fill-opacity="0.4"/>
+    <rect x="292" y="482" width="140" height="10" rx="5" fill="#C4B5A0" fill-opacity="0.3"/>
+  </g>
+  <g>
+    <rect x="525" y="305" width="230" height="240" rx="18" fill="#2E2318" stroke="#E2B857" stroke-opacity="0.65" stroke-width="2"/>
+    <circle cx="575" cy="358" r="24" fill="#E2B857"/>
+    <rect x="552" y="408" width="155" height="16" rx="8" fill="#FAF5EB" fill-opacity="0.92"/>
+    <rect x="552" y="442" width="176" height="10" rx="5" fill="#E2B857" fill-opacity="0.5"/>
+    <rect x="552" y="466" width="146" height="10" rx="5" fill="#E2B857" fill-opacity="0.35"/>
+  </g>
+  <g>
+    <rect x="785" y="330" width="230" height="215" rx="18" fill="#251C14" stroke="#E2B857" stroke-opacity="0.3"/>
+    <circle cx="835" cy="380" r="24" fill="#E2B857" fill-opacity="0.2" stroke="#E2B857"/>
+    <rect x="812" y="428" width="150" height="14" rx="7" fill="#FAF5EB" fill-opacity="0.85"/>
+    <rect x="812" y="458" width="175" height="10" rx="5" fill="#C4B5A0" fill-opacity="0.4"/>
+    <rect x="812" y="482" width="140" height="10" rx="5" fill="#C4B5A0" fill-opacity="0.3"/>
+  </g>
+  <!-- Top Corporate Header & Gold Growth Curve -->
+  <rect x="265" y="175" width="320" height="28" rx="10" fill="#FAF5EB" fill-opacity="0.88"/>
+  <rect x="265" y="220" width="440" height="14" rx="7" fill="#E2B857" fill-opacity="0.5"/>
+  <path d="M770 250 L835 215 L895 230 L965 170 L1015 182" stroke="#E2B857" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="965" cy="170" r="8" fill="#FDE68A"/>
+</svg>

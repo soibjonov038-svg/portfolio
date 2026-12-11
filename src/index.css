@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "classic-dark";
+  default: true;
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: #090e1a;
+  --color-base-200: #0f172a;
+  --color-base-300: #18233c;
+  --color-base-content: #f6f2e8;
+  --color-primary: #d4af37;
+  --color-primary-content: #090e1a;
+  --color-secondary: #1b4d3e;
+  --color-secondary-content: #f6f2e8;
+  --color-accent: #c59b38;
+  --color-accent-content: #090e1a;
+  --color-neutral: #1e293b;
+  --color-neutral-content: #e2e8f0;
+  --color-info: #38bdf8;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --radius-box: 1rem;
+  --radius-field: 0.75rem;
+  --radius-selector: 9999px;
+}
+
+@plugin "daisyui/theme" {
+  name: "classic-light";
+  color-scheme: light;
+  --color-base-100: #faf7f0;
+  --color-base-200: #f2ece0;
+  --color-base-300: #e5dcc9;
+  --color-base-content: #131c2e;
+  --color-primary: #8c2432;
+  --color-primary-content: #faf7f0;
+  --color-secondary: #b48a2c;
+  --color-secondary-content: #131c2e;
+  --color-accent: #1b4d3e;
+  --color-accent-content: #faf7f0;
+  --color-neutral: #1f2937;
+  --color-neutral-content: #faf7f0;
+  --color-info: #0284c7;
+  --color-success: #059669;
+  --color-warning: #d97706;
+  --color-error: #dc2626;
+  --radius-box: 1rem;
+  --radius-field: 0.75rem;
+  --radius-selector: 9999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--color-base-100);
+    color: var(--color-base-content);
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Classic editorial subtle grain & hairline utilities */
+.classic-border {
+  border: 1px solid color-mix(in oklab, var(--color-primary) 24%, transparent);
+}
+
+.classic-border-strong {
+  border: 1px solid color-mix(in oklab, var(--color-primary) 48%, transparent);
+}
+
+.classic-glass {
+  background: color-mix(in oklab, var(--color-base-200) 78%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* React Bits ShinyText animation */
+@keyframes shiny-sweep {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.shiny-text {
+  background: linear-gradient(
+    115deg,
+    var(--color-primary) 0%,
+    var(--color-primary) 35%,
+    #fff4cc 50%,
+    var(--color-primary) 65%,
+    var(--color-primary) 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shiny-sweep 5s linear infinite;
+}
+
+[data-theme="classic-light"] .shiny-text {
+  background: linear-gradient(
+    115deg,
+    #781b28 0%,
+    #8c2432 35%,
+    #d4af37 50%,
+    #8c2432 65%,
+    #781b28 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle floating animation */
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+/* Rotating text transition */
+@keyframes rotate-word-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+.animate-word-in {
+  animation: rotate-word-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Custom Swiper styling */
+.portfolio-swiper .swiper-pagination-bullet {
+  background: color-mix(in oklab, var(--color-base-content) 35%, transparent);
+  opacity: 1;
+  width: 8px;
+  height: 8px;
+  transition: all 0.3s ease;
+}
+
+.portfolio-swiper .swiper-pagination-bullet-active {
+  background: var(--color-primary);
+  width: 26px;
+  border-radius: 999px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-base-100);
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--color-primary) 35%, transparent);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in oklab, var(--color-primary) 65%, transparent);
+}

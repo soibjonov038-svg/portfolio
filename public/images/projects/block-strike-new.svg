@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E080A"/>
+      <stop offset="50%" stop-color="#381014"/>
+      <stop offset="100%" stop-color="#0D0405"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="350" r="410" fill="url(#redGlow)"/>
+  <!-- Perspective Tactical Grid -->
+  <g stroke="#F87171" stroke-opacity="0.16" stroke-width="1.5">
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="0" y1="600" x2="1280" y2="600"/>
+    <line x1="0" y1="670" x2="1280" y2="670"/>
+    <line x1="640" y1="360" x2="80" y2="720"/>
+    <line x1="640" y1="360" x2="380" y2="720"/>
+    <line x1="640" y1="360" x2="900" y2="720"/>
+    <line x1="640" y1="360" x2="1200" y2="720"/>
+  </g>
+  <!-- Isometric Tactical Blocks -->
+  <g transform="translate(360, 290)">
+    <polygon points="0,-60 70,-25 0,10 -70,-25" fill="#F87171"/>
+    <polygon points="-70,-25 0,10 0,95 -70,60" fill="#991B1B"/>
+    <polygon points="70,-25 0,10 0,95 70,60" fill="#DC2626"/>
+  </g>
+  <g transform="translate(920, 310)">
+    <polygon points="0,-55 64,-22 0,10 -64,-22" fill="#FBBF24"/>
+    <polygon points="-64,-22 0,10 0,85 -64,52" fill="#92400E"/>
+    <polygon points="64,-22 0,10 0,85 64,52" fill="#D97706"/>
+  </g>
+  <!-- Cyber Crosshair HUD -->
+  <g stroke="#FCA5A5" stroke-width="3">
+    <circle cx="640" cy="340" r="145" stroke-opacity="0.55" stroke-dasharray="28 16"/>
+    <circle cx="640" cy="340" r="85" stroke="#EF4444" stroke-opacity="0.9"/>
+    <line x1="640" y1="160" x2="640" y2="235"/>
+    <line x1="640" y1="445" x2="640" y2="520"/>
+    <line x1="460" y1="340" x2="535" y2="340"/>
+    <line x1="745" y1="340" x2="820" y2="340"/>
+    <circle cx="640" cy="340" r="9" fill="#FDE68A" stroke="none"/>
+  </g>
+</svg>

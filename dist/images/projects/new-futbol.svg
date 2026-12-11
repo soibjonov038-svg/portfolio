@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05160E"/>
+      <stop offset="50%" stop-color="#0A2B1B"/>
+      <stop offset="100%" stop-color="#030E08"/>
+    </linearGradient>
+    <radialGradient id="pitchGlow" cx="50%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="400" r="420" fill="url(#pitchGlow)"/>
+  <!-- Stadium floodlight beams -->
+  <polygon points="180,0 560,720 260,720" fill="url(#beam)"/>
+  <polygon points="1100,0 1020,720 720,720" fill="url(#beam)"/>
+  <!-- Emerald Pitch Perspective -->
+  <g stroke="#34D399" stroke-opacity="0.4" stroke-width="3">
+    <polygon points="180,580 1100,580 960,260 320,260" fill="#064E3B" fill-opacity="0.4"/>
+    <line x1="640" y1="260" x2="640" y2="580"/>
+    <ellipse cx="640" cy="410" rx="115" ry="62" fill="none"/>
+    <rect x="460" y="260" width="360" height="82" fill="none"/>
+  </g>
+  <!-- Golden Stylized Soccer Emblem / Ball -->
+  <g transform="translate(640, 340)">
+    <circle cx="0" cy="0" r="88" fill="#F8FAFC" stroke="#D4AF37" stroke-width="5"/>
+    <polygon points="0,-34 32,-10 20,28 -20,28 -32,-10" fill="#0F172A"/>
+    <polygon points="0,-88 26,-62 -26,-62" fill="#0F172A"/>
+    <polygon points="82,-26 52,-4 66,34 84,12" fill="#0F172A"/>
+    <polygon points="-82,-26 -52,-4 -66,34 -84,12" fill="#0F172A"/>
+    <polygon points="-32,82 -24,52 24,52 32,82" fill="#0F172A"/>
+    <path d="M0 -34 L0 -62 M32 -10 L52 -4 M-32 -10 L-52 -4 M20 28 L24 52 M-20 28 L-24 52" stroke="#0F172A" stroke-width="4"/>
+  </g>
+</svg>
